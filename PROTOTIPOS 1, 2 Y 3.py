@@ -43,9 +43,9 @@ NOMBRES_VIAS = ["Cra 27 (N)", "Av. Q. Seca (E)", "Cra 27 (S)", "Av. Q. Seca (O)"
 # ██████████████████████████████████████████████████████████████████████████████
 # ==============================================================================
 
-# PROTOTIPO_ACTIVO = 1   # ← Descomenta esta línea para activar Prototipo 1
+PROTOTIPO_ACTIVO = 1   # ← Descomenta esta línea para activar Prototipo 1
 # PROTOTIPO_ACTIVO = 2   # ← Descomenta esta línea para activar Prototipo 2
-PROTOTIPO_ACTIVO = 3     # ← Descomenta esta línea para activar Prototipo 3
+# PROTOTIPO_ACTIVO = 3     # ← Descomenta esta línea para activar Prototipo 3
 
 DURACION_CICLO = 160
 
